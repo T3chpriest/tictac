@@ -7,7 +7,7 @@ class Cell:
     def __init__(self, x, y):
         self.__x = x
         self.__y = y
-        self.value = CS.EMPTY
+        self.state = CS.EMPTY
 
     @property
     def x(self):
@@ -18,9 +18,9 @@ class Cell:
         return self.__y
 
     @property
-    def value(self):
+    def state(self):
         return self.__value
 
-    @value.setter
-    def value(self, value):
+    @state.setter
+    def state(self, value):
         self.__value = value
