@@ -1,4 +1,4 @@
-from CellState import CellState as CS
+from model.CellState import CellState as CS
 
 
 class Cell:

@@ -1,5 +1,4 @@
-from Cell import Cell
-import CellState
+from model.Cell import Cell
 
 
 class Field:
